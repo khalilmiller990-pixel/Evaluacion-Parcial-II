@@ -7,15 +7,6 @@ Aplicación de escritorio WinForms en C# con Entity Framework Core y SQLite para
 - .NET 10 SDK
 - Windows (Windows Forms)
 
-## Ejecución
-
-Abra `Evaluacion Parcial II.slnx` en Visual Studio o ejecute:
-
-```powershell
-dotnet run --project "Evaluacion Parcial II\Evaluacion Parcial II.csproj"
-```
-
-La base de datos `ventas.db` se crea automáticamente en `%LOCALAPPDATA%\TiendaRopaVentas` al iniciar la aplicación.
 
 ## Capas
 
