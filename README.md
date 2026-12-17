@@ -39,5 +39,4 @@ El proyecto incluye `.gitignore` para excluir artefactos generados y archivos lo
 <img width="997" height="398" alt="Captura de pantalla 2026-12-17 123008" src="https://github.com/user-attachments/assets/7b077552-9933-47ba-be8d-2fe0c234132d" />
 <img width="973" height="310" alt="Captura de pantalla 2026-12-17 122930" src="https://github.com/user-attachments/assets/4f525f84-3e4e-4fc6-b584-7f0dcd864364" />
 <img width="975" height="432" alt="Captura de pantalla 2026-12-17 122832" src="https://github.com/user-attachments/assets/73b4ced9-e89e-49a3-865c-4c43106dbbe6" />
-<img width="802" height="155" alt="Captura de pantalla 2026-12-16 151403" src="https://github.com/user-attachments/assets/c22adc17-1040-42bc-826c-778266e784e6" />
 
